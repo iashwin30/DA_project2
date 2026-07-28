@@ -58,6 +58,7 @@ The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Py
 - Customer Sentiment Analysis
 - SQL Querying
 - Dashboard Development
+- Sentimental Analysis
 - Business Insight Generation
 - Version Control using Git & GitHub
 
@@ -119,6 +120,33 @@ Amazon_Ecommerce_Product_Analysis/
 
 ---
 
+# 📈 SQL Analysis & Key Findings
+
+## Business Question 1: Price Elasticity Analysis
+
+**Objective**
+Analyze the relationship between discount percentages, customer engagement, and customer satisfaction across product categories.
+
+**Key Findings**
+- Discount effectiveness varies across product categories.
+- Higher discounts do not consistently result in higher customer ratings.
+- Categories respond differently to discount strategies, highlighting the need for category-specific pricing decisions.
+
+---
+
+## Business Question 2: Optimal Discount Range
+
+**Objective**
+Identify the discount range that delivers the highest customer satisfaction and engagement within each product category.
+
+**Key Findings**
+- The optimal discount range differs across product categories.
+- Computers & Accessories perform best with 41–60% discounts.
+- Office Products achieve the highest customer satisfaction with 1–20% discounts.
+- Businesses should adopt category-specific discount strategies rather than applying a uniform discount policy.
+
+
+---
 ## 🚀 Future Enhancements
 
 - Complete SQL-based business analysis

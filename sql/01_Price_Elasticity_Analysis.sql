@@ -3,8 +3,8 @@
 -- Which categories have the highest price elasticity relative to discounts?
 --
 -- Objective:
--- Identify product categories where discounts have the strongest
--- relationship with customer engagement.
+-- Analyze the relationship between discount percentages,
+-- customer engagement, and customer satisfaction across product categories.
 --
 -- Tools:
 -- Google BigQuery
@@ -14,7 +14,7 @@ SELECT
   category,
   COUNT(DISTINCT product_id) AS total_products,
   ROUND(AVG(discount_percentage), 2) AS avg_discount_pct,
-  ROUND(AVG(rating_count), 2) AS avg_reviews,
+  ROUND(AVG(rating_count), 2) AS avg_reviews_count,
   ROUND(CORR(discount_percentage, rating_count), 3)
     AS discount_review_correlation,
   ROUND(CORR(discount_percentage, rating), 3) AS discount_rating_correlation,
