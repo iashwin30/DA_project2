@@ -127,10 +127,29 @@ Amazon_Ecommerce_Product_Analysis/
 **Objective**
 Analyze the relationship between discount percentages, customer engagement, and customer satisfaction across product categories.
 
+**SQL File**
+
+sql/[01_Price_Elasticity_Analysis.sql](sql/01_Price_Elasticity_Analysis.sql)
+
+
+**Query Output**
+
+![01_Price_Elasticity_Analysis.png](images/sql_outputs/01_Price_Elasticity_Analysis.png)
+
+
+
 **Key Findings**
 - Discount effectiveness varies across product categories.
 - Higher discounts do not consistently result in higher customer ratings.
 - Categories respond differently to discount strategies, highlighting the need for category-specific pricing decisions.
+
+**Business Insights**
+
+- Customer response to discounts varies significantly across product categories, indicating that a single pricing strategy is unlikely to maximize sales across all products.
+- Higher discounts do not consistently lead to better customer ratings or engagement, suggesting that factors such as product quality, brand reputation, and customer experience play a larger role in purchasing decisions.
+- Categories with stronger discount elasticity present opportunities for targeted promotional campaigns to increase customer engagement and sales.
+- Businesses should adopt data-driven pricing strategies by evaluating category-specific customer behavior instead of relying solely on aggressive discounting.
+- Optimizing discounts based on customer response can improve profitability while maintaining customer satisfaction.
 
 ---
 
@@ -139,14 +158,66 @@ Analyze the relationship between discount percentages, customer engagement, and 
 **Objective**
 Identify the discount range that delivers the highest customer satisfaction and engagement within each product category.
 
+**SQL File**
+
+sql/[02_Optimal_Discount_Range.sql](sql/02_Optimal_Discount_Range.sql)
+
+
+**Query Output**
+
+![02_Optimal_Discount_Range.png](images/sql_outputs/02_Optimal_Discount_Range.png)
+
 **Key Findings**
 - The optimal discount range differs across product categories.
 - Computers & Accessories perform best with 41–60% discounts.
 - Office Products achieve the highest customer satisfaction with 1–20% discounts.
 - Businesses should adopt category-specific discount strategies rather than applying a uniform discount policy.
 
+**Business Insights**
+
+- The optimal discount percentage differs across product categories, demonstrating that pricing strategies should be customized rather than standardized.
+- Moderate discounts often achieve the best balance between customer satisfaction and profitability, reducing the need for excessive price reductions.
+- Category-specific discount optimization enables businesses to maximize sales while protecting profit margins.
+- Applying targeted promotional strategies based on historical customer behavior can improve conversion rates and customer retention.
+- Data-driven discount planning helps businesses allocate promotional budgets more efficiently and improve overall pricing effectiveness.
 
 ---
+## Business Question 3 : High Profit Potential Products
+
+**Objective**
+
+Identify premium-priced products with positive customer sentiment to highlight high-value products that are well-received by customers.
+
+
+**SQL File**
+
+sql/[03_High_Profit_Potential_Products.sql](sql/03_High_Profit_Potential_Products.sql)
+
+**Query Output**
+
+![03_High_Profit_Potential_Products.png](images/sql_outputs/03_High_Profit_Potential_Products.png)
+
+
+**Key Findings**
+
+- 9 of the Top 10 products belong to the Electronics category.
+- Smart TVs account for the majority of premium products, with one premium smartphone also appearing in the Top 10.
+- Only one product belongs to the Home & Kitchen category.
+- Product ratings range from 4.1 to 4.7, indicating consistently high customer satisfaction.
+- Most products have thousands of customer reviews, demonstrating strong customer engagement and credibility.
+- Premium products continue to receive positive customer sentiment, even at prices ranging from ₹65,000 to ₹139,900.
+
+**Business Insights**
+
+- Electronics, particularly Smart TVs, dominate the premium product segment with strong customer satisfaction and engagement.
+- Premium pricing does not negatively impact customer perception when products consistently deliver quality.
+- High review volumes combined with strong ratings indicate established customer trust and market acceptance.
+- Strategic discounts on premium products appear to encourage purchases while maintaining positive customer sentiment.
+- The Home & Kitchen category has limited representation among premium products, indicating potential opportunities to expand premium offerings or strengthen marketing strategies.
+
+
+---
+
 ## 🚀 Future Enhancements
 
 - Complete SQL-based business analysis
