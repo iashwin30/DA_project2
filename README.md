@@ -2,7 +2,9 @@
 
 ## 📌 Project Overview
 
-This project presents an end-to-end Exploratory Data Analysis (EDA) of Amazon e-commerce product data to uncover valuable business insights into pricing, discounts, customer ratings, reviews, and sentiment.
+This project presents an end-to-e
+
+nd Exploratory Data Analysis (EDA) of Amazon e-commerce product data to uncover valuable business insights into pricing, discounts, customer ratings, reviews, and sentiment.
 
 The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Python, SQL, and Tableau** to demonstrate a complete data analytics workflow. The project showcases practical data cleaning, exploratory analysis, sentiment analysis, and visualization techniques commonly used by Data Analysts.
 
@@ -220,7 +222,9 @@ sql/[03_High_Profit_Potential_Products.sql](sql/03_High_Profit_Potential_Product
 ## Business Question 4: Negative Sentiment By Category
 
 **Objective**
-Identify the discount range that delivers the highest customer satisfaction and engagement within each product category.
+
+
+Identify product categories with the highest proportion of negative customer reviews and understand the factors contributing to customer dissatisfaction.
 
 **SQL File**
 
@@ -247,7 +251,35 @@ sql/[04_Negative_Sentiment_By_Category.sql](sql/04_Negative_Sentiment_By_Categor
 - Monitor customer sentiment regularly after implementing improvements to evaluate whether corrective actions lead to higher ratings and more positive customer feedback.
 - Use sentiment analysis alongside ratings and pricing metrics to support data-driven product improvement strategies and enhance the overall customer experience.
 ---
+## Business Question 5: Negative Sentiment By Category
 
+**Objective**
+
+Analyze the relationship between discount percentages and customer sentiment to determine whether heavily discounted products are more likely to receive negative reviews.
+
+**SQL File**
+
+[05_Discount_vs_Sentiment_Analysis.sql](sql/05_Discount_vs_Sentiment_Analysis.sql)
+
+**Query Output**
+
+![05_Discount_Vs_Sentiment_Analysis.png](images/sql_outputs/05_Discount_Vs_Sentiment_Analysis.png)
+
+**Key Findings**
+
+- Positive sentiment accounted for the majority of customer reviews (1,435 reviews) with an average discount of 47.98%, indicating that heavily discounted products can still achieve high customer satisfaction when product quality meets expectations.
+- Negative sentiment represented only 29 reviews, with an average discount of 43.90%, suggesting that higher discounts alone are not a primary driver of negative customer sentiment.
+- Products with positive sentiment achieved a higher average rating (4.10) than negatively reviewed products (3.89), demonstrating a clear relationship between customer satisfaction and product ratings.
+- The average selling price of positively reviewed products (₹5,474.83) was higher than that of negatively reviewed products (₹4,217.55), indicating that customers are willing to pay more for products that deliver a better overall experience.
+- The limited number of negative reviews compared to positive reviews suggests that the overall product portfolio maintains a strong level of customer satisfaction.
+
+**Business Insights**
+
+- The analysis indicates that higher discounts do not necessarily lead to negative customer sentiment. Customer satisfaction appears to depend more on product quality, performance, and value than on discount levels alone.
+- Products combining competitive discounts with positive customer sentiment present opportunities for sustained promotional campaigns, as they successfully balance customer value and satisfaction.
+- Rather than increasing discounts further, businesses should focus on maintaining product quality, accurate product descriptions, and reliable customer service to preserve positive customer experiences.
+- Although negative reviews are relatively few, they should be analyzed individually to identify recurring issues such as product defects, unmet expectations, or delivery-related problems.
+- Businesses should combine pricing strategies with sentiment analysis to optimize promotional decisions, ensuring discounts support customer satisfaction without reducing perceived product value.
 
 ## 🚀 Future Enhancements
 
