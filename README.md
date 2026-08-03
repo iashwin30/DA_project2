@@ -217,6 +217,37 @@ sql/[03_High_Profit_Potential_Products.sql](sql/03_High_Profit_Potential_Product
 
 
 ---
+## Business Question 4: Negative Sentiment By Category
+
+**Objective**
+Identify the discount range that delivers the highest customer satisfaction and engagement within each product category.
+
+**SQL File**
+
+sql/[04_Negative_Sentiment_By_Category.sql](sql/04_Negative_Sentiment_By_Category.sql)
+
+
+**Query Output**
+
+![04_Negative_Sentiment_By_Category.png](images/sql_outputs/04_Negative_Sentiment_By_Category.png)
+
+**Key Findings**
+- Product categories were ranked based on the percentage of negative customer reviews, making it easy to identify categories with the highest levels of customer dissatisfaction.
+- Along with sentiment distribution, the analysis compared average ratings, average discount percentages, and the number of products and reviews within each category.
+- Categories with a higher proportion of negative reviews generally had lower average customer ratings, indicating a strong relationship between sentiment and product satisfaction.
+- The analysis also showed that offering larger discounts did not necessarily reduce negative sentiment, suggesting that product quality and customer experience have a greater influence on customer opinions than pricing alone.
+- Categories with a large number of reviews provide more reliable indicators of customer sentiment and should be prioritized when investigating recurring issues.
+
+**Business Insights**
+
+- Prioritize quality improvements in categories with the highest percentage of negative reviews to improve customer satisfaction and reduce negative feedback.
+- Analyze customer review text for these categories to identify common complaints, such as product quality, durability, packaging, delivery delays, or misleading product descriptions.
+- Do not rely solely on discounts to improve customer perception. While discounts can increase sales, they cannot compensate for poor product quality or customer experience.
+- Strengthen quality assurance and supplier evaluation for products within high-negative-sentiment categories to minimize recurring issues.
+- Monitor customer sentiment regularly after implementing improvements to evaluate whether corrective actions lead to higher ratings and more positive customer feedback.
+- Use sentiment analysis alongside ratings and pricing metrics to support data-driven product improvement strategies and enhance the overall customer experience.
+---
+
 
 ## 🚀 Future Enhancements
 
