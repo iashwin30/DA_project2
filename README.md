@@ -281,7 +281,48 @@ Analyze the relationship between discount percentages and customer sentiment to 
 - Although negative reviews are relatively few, they should be analyzed individually to identify recurring issues such as product defects, unmet expectations, or delivery-related problems.
 - Businesses should combine pricing strategies with sentiment analysis to optimize promotional decisions, ensuring discounts support customer satisfaction without reducing perceived product value.
 
-## 🚀 Future Enhancements
+---
+## Business Question 6: Subcategories correlation between rating and positive sentiment
+
+**Objective**
+
+To evaluate whether customer star ratings accurately reflect the sentiment expressed in written reviews across different product subcategories. This analysis compares ratings with review sentiment to validate the reliability of ratings as a measure of customer satisfaction and identify any inconsistencies.
+
+**SQL File**
+
+[06_Rating_vs_Sentiment_Validation.sql](sql/06_Rating_vs_Sentiment_Validation.sql)
+
+**Query Output**
+
+![06_Rating_vs_Sentiment_Validation.png](images/sql_outputs/06_Rating_vs_Sentiment_Validation.png)
+
+**Key Findings**
+
+- Most product subcategories demonstrated a very high level of positive customer sentiment, with positive sentiment percentages ranging from 92% to 100% across the analyzed categories.
+- All analyzed subcategories were classified as "Highly Validated" or "Well Validated", indicating that customer ratings generally align with the sentiment expressed in review text.
+- Kitchen & Home Appliances recorded one of the highest positive sentiment scores (98.7%) with an average rating of 4.05, suggesting consistently positive customer experiences.
+- Accessories & Peripherals (Computers & Accessories) achieved a 98.4% positive sentiment with an average rating of 4.15, demonstrating excellent consistency between ratings and customer opinions.
+- Several subcategories including Headphones, Home Audio, Mobile Accessories, Cameras & Photography, Components, Networking Devices, Printers, and Accessories showed 100% positive sentiment, indicating overwhelmingly positive customer feedback.
+- Office Paper Products produced the strongest measurable rating–sentiment correlation (0.369), suggesting that higher ratings closely matched positive review sentiment within this subcategory.
+- Some subcategories exhibited relatively low or slightly negative correlation values despite maintaining high positive sentiment. This occurs because nearly all reviews are positive, resulting in very little variation in sentiment values available for correlation analysis.
+- Multiple subcategories returned NaN (Not a Number) for the correlation coefficient. This is expected because all reviews in those groups were classified as positive (100% positive sentiment), leaving no variation in the sentiment variable required for Pearson correlation calculation.
+- Rating standard deviation remained relatively low across all subcategories (approximately 0.10–0.36), indicating that customer ratings are generally consistent with minimal disagreement among reviewers.
+
+
+**Business Insights**
+
+- The analysis confirms that star ratings are generally reliable indicators of customer satisfaction for the Amazon product categories included in this dataset.
+- The consistently high positive sentiment across most subcategories suggests that the product portfolio is well received by customers, reflecting strong product quality and overall customer experience.
+- Subcategories with 100% positive sentiment represent products that can be highlighted in marketing campaigns, recommendation systems, and promotional activities to strengthen customer trust and drive sales.
+- Low rating variability indicates that customer opinions are stable, reducing uncertainty when evaluating product performance based solely on ratings.
+- The relatively low or negative correlation values observed in a few highly rated subcategories should not be interpreted as poor customer satisfaction. Instead, they are primarily a statistical limitation caused by the lack of sentiment variation when almost every review is positive.
+- Monitoring both review text sentiment and star ratings together provides a more comprehensive measure of customer satisfaction than relying on ratings alone, helping businesses identify hidden issues that numerical ratings may not reveal.
+- Future analyses should prioritize subcategories with a broader mix of positive, neutral, and negative reviews, as correlation metrics become more meaningful when sentiment values exhibit greater variation.
+
+--- 
+
+
+## 🚀Future Enhancements
 
 - Complete SQL-based business analysis
 - Develop an interactive Tableau dashboard
@@ -290,6 +331,8 @@ Analyze the relationship between discount percentages and customer sentiment to 
 - Deploy an interactive analytics dashboard
 
 ---
+
+
 
 ## 👨‍💻 Author
 
