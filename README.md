@@ -2,9 +2,7 @@
 
 ## 📌 Project Overview
 
-This project presents an end-to-e
-
-nd Exploratory Data Analysis (EDA) of Amazon e-commerce product data to uncover valuable business insights into pricing, discounts, customer ratings, reviews, and sentiment.
+This project presents an end-to-end Exploratory Data Analysis (EDA) of Amazon e-commerce product data to uncover valuable business insights into pricing, discounts, customer ratings, reviews, and sentiment.
 
 The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Python, SQL, and Tableau** to demonstrate a complete data analytics workflow. The project showcases practical data cleaning, exploratory analysis, sentiment analysis, and visualization techniques commonly used by Data Analysts.
 
@@ -320,7 +318,39 @@ To evaluate whether customer star ratings accurately reflect the sentiment expre
 - Future analyses should prioritize subcategories with a broader mix of positive, neutral, and negative reviews, as correlation metrics become more meaningful when sentiment values exhibit greater variation.
 
 --- 
+## Business Question 7: 
 
+**Objective**
+
+Identify categories containing highly rated products with relatively few reviews, highlighting quality products that may have low customer awareness.
+
+**SQL File**
+
+[07_Hidden_Gems.sql](sql/07_Hidden_Gems.sql)
+
+**Query Output**
+
+![07_Hidden_Gems.png](images/sql_outputs/07_Hidden_Gems.png)
+
+
+**Key Findings**
+
+- Computers & Accessories emerges as a strong hidden-gem category, with the highlighted product achieving a 5.0 rating from only 23 reviews.
+- The product has 7,732 reviews as the category median, meaning its 23 reviews are extremely low compared with typical products in the category.
+- The product also has positive sentiment, supporting the indication of strong customer satisfaction.
+- A 50% discount is currently associated with the highlighted product, creating an additional opportunity to increase visibility and sales.
+- The result is classified as a 🌟 Premium Hidden Gem because it combines a 5.0 rating with a review count far below its category median.
+
+**Business Insights**
+
+The Computers & Accessories category contains quality products that appear to be significantly underexposed despite excellent customer satisfaction.
+
+- **Increase visibility:** Promote highly rated, low-review products through recommendations, search placement, and targeted campaigns.
+- **Leverage social proof:** Products with a 5.0 rating can be promoted as quality picks, while encouraging more genuine customer reviews can strengthen their credibility.
+- **Use discounts strategically:** The 50% discount provides an opportunity to attract new customers and increase product awareness.
+- **Identify similar products:** The same category-level median approach can be used to discover other hidden gems that may deserve additional marketing attention.
+
+___
 
 ## 🚀Future Enhancements
 
