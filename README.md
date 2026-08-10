@@ -423,29 +423,46 @@ Identify the 10 lowest-rated products with negative sentiment to determine which
 
 ---
 
-## Business Question 10: 
+## Business Question 10: Category Performance Scorecard: Which categories win on price, ratings, and sentiment?
 
 **Objective**
 
+- Evaluate category performance across price, ratings, positive sentiment, and review volume.
+- Rank categories based on their performance across each individual metric.
+- Identify top-performing categories using a combined composite score.
+- Classify categories into performance tiers to simplify business interpretation.
+- Identify improvement opportunities by comparing pricing, customer satisfaction, and engagement.
 
 
 **SQL File**
 
-
+[10_Category_Performance_Scorecard.sql](sql/10_Category_Performance_Scorecard.sql)
 
 **Query Output**
 
-
+![10_Category_Performance_Scorecard.png](images/sql_outputs/10_Category_Performance_Scorecard.png)
 
 **Key Findings**
 
-
+- Toys & Games ranked #1 overall with a composite score of 2.0, supported by the lowest average price (₹150), 4.3 rating, and 100% positive sentiment.
+- Musical Instruments and Home Improvement were the next strongest categories, both achieving a 3.5 composite score with 100% positive sentiment.
+- Electronics has the largest product portfolio with 490 products and the second-highest review volume (29,998), indicating strong market activity.
+- Office Products achieved the highest average rating (4.31) and ranked #2 on price, but its 93.5% positive sentiment limited its overall performance.
+- Home & Kitchen ranked lowest overall with a 6.8 composite score, despite maintaining a strong 97.5% positive sentiment.
 
 **Business Insights**
 
+- Prioritize value-driven categories such as Toys & Games and Home Improvement, where competitive pricing is combined with strong customer satisfaction.
+- Optimize Electronics pricing, as its high average price of ₹10,128 reduces its overall performance despite strong product presence and customer engagement.
+- Use Computers & Accessories as a benchmark, as it demonstrates a balanced combination of product scale, ratings, sentiment, and review volume.
+- Improve Home & Kitchen performance through pricing optimization and product-quality improvements while maintaining its strong positive customer sentiment.
+- Investigate low-rated categories and products, particularly Car & Motorbike, which has the lowest average rating (3.8) despite showing 100% positive sentiment.
 
+
+**Note**
+
+- Categories with very few products may produce less representative rankings and should be interpreted cautiously.
 ___
-
 
 
 ## 🚀Future Enhancements
