@@ -318,7 +318,7 @@ To evaluate whether customer star ratings accurately reflect the sentiment expre
 - Future analyses should prioritize subcategories with a broader mix of positive, neutral, and negative reviews, as correlation metrics become more meaningful when sentiment values exhibit greater variation.
 
 --- 
-## Business Question 7: 
+## Business Question 7: Which Categories have high ratings but surprisingly low reviews counts?
 
 **Objective**
 
@@ -352,6 +352,102 @@ The Computers & Accessories category contains quality products that appear to be
 
 ___
 
+---
+## Business Question 8: What is the average review length by sentiment, and does it correlate with rating?
+
+**Objective**
+
+Determine whether customers with different sentiment levels write reviews of different lengths, and whether review length is related to product rating.
+
+**SQL File**
+
+[08_Review_Length_Sentiment.sql](sql/08_Review_Length_Sentiment.sql)
+
+**Query Output**
+
+![08_Review_Length_Sentiment.png](images/sql_outputs/08_Review_Length_Sentiment.png)
+
+**Key Findings**
+
+- Positive reviews dominate the dataset, with 1,435 reviews (97.9%), compared with only 29 negative and 1 neutral review.
+- Positive reviews have the highest average review length at 1,419, more than twice the negative-review average of 698.
+- Positive reviews have an average rating of 4.10, while negative reviews average 3.89.
+- The correlation between review length and rating for positive reviews is 0.0719, indicating a very weak positive relationship.
+- Negative reviews show a correlation of 0.0904, also indicating a very weak relationship.
+
+
+**Business Insights**
+
+**What customers value:**
+- Satisfied customers write 2x longer reviews → 
+  *Action: Extract key themes from long positive reviews for marketing copy*
+
+**What to monitor:**
+- Very weak correlation (0.072) between review length and rating → 
+  *Action: Don't rely on review length alone; use sentiment + rating together*
+
+**Data quality note:**
+- Negative reviews significantly underrepresented (29 vs 1,435) → 
+  *Consider: Collecting more negative feedback for balanced analysis*
+___
+
+## Business Question 9: Bottom 10 products (low rating + negative sentiment) - quick-fix or discontinue?
+
+**Objective**
+
+Identify the 10 lowest-rated products with negative sentiment to determine which products require quick improvements or potential discontinuation.
+
+**SQL File**
+
+[09_Bottom_10_Products.sql](sql/09_Bottom_10_Products.sql)
+
+**Query Output**
+
+![09_Bottom_10_Products.png](images/sql_outputs/09_Bottom_10_Products.png)
+
+**Key Findings**
+
+- All 10 products have 100% negative sentiment in the analyzed reviews.
+- Ratings range from 3.2 to 3.8, indicating moderate-to-low customer satisfaction.
+- The top 4 products are classified as 🟡 Monitor & Improve, with ratings between 3.2–3.3.
+- The remaining 6 products are classified as Low Risk, despite having 100% negative sentiment.
+- Each product has only 1 negative review and 0 positive reviews in the analyzed sentiment data, so the sentiment sample is very limited.
+
+**Business Insights**
+
+- Focus on product improvement rather than immediate discontinuation, especially for the lowest-rated products.
+- The 3.2–3.3 rated products should receive priority for quality checks and customer feedback analysis.
+- Products with high rating_count but negative sentiment should be investigated carefully, as they may have a larger customer base but unresolved issues.
+- Since the sentiment sample is small, more customer reviews should be collected before making a discontinue decision.
+- The results suggest a need to investigate product quality, usability, and customer complaints before deciding whether to fix or discontinue a product.
+
+---
+
+## Business Question 10: 
+
+**Objective**
+
+
+
+**SQL File**
+
+
+
+**Query Output**
+
+
+
+**Key Findings**
+
+
+
+**Business Insights**
+
+
+___
+
+
+
 ## 🚀Future Enhancements
 
 - Complete SQL-based business analysis
@@ -360,8 +456,7 @@ ___
 - Publish project findings with dashboard screenshots
 - Deploy an interactive analytics dashboard
 
----
-
+ 
 
 
 ## 👨‍💻 Author
