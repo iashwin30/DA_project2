@@ -4,7 +4,7 @@
 
 This project presents an end-to-end Exploratory Data Analysis (EDA) of Amazon e-commerce product data to uncover valuable business insights into pricing, discounts, customer ratings, reviews, and sentiment.
 
-The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Python, SQL, and Tableau** to demonstrate a complete data analytics workflow. The project showcases practical data cleaning, exploratory analysis, sentiment analysis, and visualization techniques commonly used by Data Analysts.
+The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Python, SQL, and Power BI** to demonstrate a complete data analytics workflow. The project showcases practical data cleaning, exploratory analysis, sentiment analysis, and visualization techniques commonly used by Data Analysts.
 
 ---
 
@@ -16,7 +16,7 @@ The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Py
 - Explore customer ratings and review patterns
 - Perform sentiment analysis on customer reviews
 - Generate actionable business insights
-- Build an interactive Tableau dashboard
+- Build an interactive Power BI dashboard
 
 ---
 
@@ -44,7 +44,7 @@ The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Py
 - TextBlob
 - Jupyter Notebook
 - SQL
-- Tableau
+- Power BI
 - Git & GitHub
 
 ---
@@ -58,7 +58,7 @@ The dataset was sourced from **Kaggle** and analyzed using **Microsoft Excel, Py
 - Customer Sentiment Analysis
 - SQL Querying
 - Dashboard Development
-- Sentimental Analysis
+- Sentiment Analysis
 - Business Insight Generation
 - Version Control using Git & GitHub
 
@@ -82,7 +82,7 @@ Amazon_Ecommerce_Product_Analysis/
 │
 ├── sql/
 │
-├── tableau/
+├── Power BI/
 │
 ├── README.md
 ├── requirements.txt
@@ -104,7 +104,7 @@ Amazon_Ecommerce_Product_Analysis/
 9. Customer Sentiment Analysis using TextBlob
 10. Business Insights & Recommendations
 11. SQL Analysis
-12. Tableau Dashboard Development
+12. Power BI Dashboard Development
 
 ---
 
@@ -468,7 +468,7 @@ ___
 ## 🚀Future Enhancements
 
 - Complete SQL-based business analysis
-- Develop an interactive Tableau dashboard
+- Develop an interactive Power BI dashboard
 - Add advanced sentiment analysis techniques
 - Publish project findings with dashboard screenshots
 - Deploy an interactive analytics dashboard
@@ -480,4 +480,4 @@ ___
 
 **Raghunath E**
 
-Aspiring Data Analyst | Python | SQL | Excel | Tableau | Power BI
+Aspiring Data Analyst | Python | SQL | Excel | Power BI
